@@ -1,0 +1,28 @@
+# Schéma
+## Collection type:
+### Facture
+| type | name |
+| ---- | ---- |
+| Text | ref |
+| Text | nom |
+| Date | date |
+| Media | media |
+| Rich text | info |
+### Entreprise
+| type | name |
+| ---- | ---- |
+| Text | nom |
+| Rich text | info |
+| Relation-with | factures |
+### Ajouter au user créé de base par strapi:
+| type | name |
+| ---- | ---- |
+| Rich text | info |
+| Relation-with | Entreprises |
+## Single type
+### Paramètre
+| type | name |
+| ---- | ---- |
+| Text | title |
+| Rich text | home |
+| Text | footer |
