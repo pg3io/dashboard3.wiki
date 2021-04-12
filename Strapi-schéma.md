@@ -13,12 +13,12 @@
 | ---- | ---- |
 | Text | nom |
 | Rich text | info |
-| Relation-with | factures |
+| Relation-with | Entreprise a plusieurs Factures |
 ### Ajouter au user créé de base par strapi:
 | type | name |
 | ---- | ---- |
 | Rich text | info |
-| Relation-with | Entreprises |
+| Relation-with | user a plusieurs Entreprises |
 ## Single type
 ### Paramètre
 | type | name |
