@@ -8,6 +8,7 @@
 | Date | date |
 | Media | media |
 | Rich text | info |
+| Boolean | payer |
 ### Entreprise
 | type | name |
 | ---- | ---- |
