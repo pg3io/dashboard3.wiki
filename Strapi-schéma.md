@@ -9,17 +9,28 @@
 | Media | media |
 | Rich text | info |
 | Boolean | payer |
+## Ged
+| type | name |
+| ---- | ---- |
+| Text | nom |
+| Enumeration | type |
+| Date | date |
+| Media | media |
 ### Entreprise
 | type | name |
 | ---- | ---- |
 | Text | nom |
 | Rich text | info |
 | Relation-with | entreprise a plusieurs Factures |
+| Relation-with | entreprise a plusieurs Geds |
 ### Ajouter au user créé de base par strapi:
 | type | name |
 | ---- | ---- |
 | Rich text | info |
 | Relation-with | user a plusieurs Entreprises |
+| Boolean | Factures |
+| Boolean | Ged |
+| Boolean | Activites |
 ## Single type
 ### Paramètre
 | type | name |
