@@ -15,7 +15,7 @@
 | Text | nom |
 | Enumeration | type |
 | Date | date |
-| Media | media |
+| Media | fichier |
 ### Entreprise
 | type | name |
 | ---- | ---- |
