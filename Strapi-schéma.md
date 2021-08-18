@@ -38,3 +38,7 @@
 | Text | title |
 | Rich text | home |
 | Text | footer |
+### Zammad
+| type | name |
+| ---- | ---- |
+| Text | token |
