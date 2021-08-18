@@ -28,9 +28,9 @@
 | ---- | ---- |
 | Rich text | info |
 | Relation-with | user a plusieurs Entreprises |
-| Boolean | Factures |
-| Boolean | Ged |
-| Boolean | Activites |
+| Boolean | factures |
+| Boolean | ged |
+| Boolean | activites |
 ## Single type
 ### Paramètre
 | type | name |
