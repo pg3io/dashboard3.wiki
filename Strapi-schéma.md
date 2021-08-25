@@ -41,7 +41,7 @@
 ### Zammad
 Cette partie est optionelle et concerne le helpdesk Zammad
 url : URL de votre applicatif Zammad (ex : https://zammad.example.com/)
-token : un token pour l'API Zammad, les permissions nécéssaires sont listés [ici](https://github.com/pg3io/dashboard3/wiki/Permissions-Zammad)
+token : un token pour l'API Zammad, [Permissions nécéssaires](https://github.com/pg3io/dashboard3/wiki/Permissions-Zammad)
 | type | name |
 | ---- | ---- |
 | Text | token |
