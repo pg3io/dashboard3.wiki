@@ -38,8 +38,7 @@
 | Text | title |
 | Rich text | home |
 | Text | footer |
-### Zammad
-Cette partie est optionelle et concerne le helpdesk Zammad
+### Zammad (optionel)
 
 url : URL de votre applicatif Zammad (ex : https://zammad.example.com/)
 
