@@ -38,6 +38,8 @@
 | Text | title |
 | Rich text | home |
 | Text | footer |
+| Rich Text | login |
+| Media | logo |
 ### Zammad (optionel)
 
 url : URL de votre applicatif Zammad (ex : https://zammad.example.com/)
