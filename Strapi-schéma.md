@@ -23,6 +23,7 @@
 | Rich text | info |
 | Relation-with | entreprise a plusieurs Factures |
 | Relation-with | entreprise a plusieurs Geds |
+| Text | id du table grafana |
 ### Ajouter au user créé de base par strapi:
 | type | name |
 | ---- | ---- |
@@ -40,6 +41,9 @@
 | Text | footer |
 | Rich Text | login |
 | Media | logo |
+| Text | grafana_url |
+| Boolean | zammad |
+| Boolean | grafana |
 ### Zammad (optionel)
 
 url : URL de votre applicatif Zammad (ex : https://zammad.example.com/)
