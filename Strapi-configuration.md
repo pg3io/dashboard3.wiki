@@ -30,9 +30,7 @@
 
 ### Public
 **Parametre**
-* count
 * find
-* findone
 
 # Configuration
 *installer le plugin graphql*
