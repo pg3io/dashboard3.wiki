@@ -6,6 +6,11 @@
 * find
 * findone
 
+**Ged**
+* count
+* find
+* findone
+
 **Facture**
 * count
 * find
