@@ -27,6 +27,13 @@
   * update
 * userpermission
   * searchusers
+
+### Public
+**Parametre**
+* count
+* find
+* findone
+
 # Configuration
 *installer le plugin graphql*
 ## Settings - Advanced Settings
