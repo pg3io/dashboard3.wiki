@@ -28,14 +28,13 @@ Le dossier 'tests' contient des tests automatisés du front-end via [Cypress](ht
 
 3. Créer le fichier 'cypress.env.json' sur le même format que 'example.env.json'
 
-```
+```json
 {
     "site": "<URL de votre dashboard>",
     "identifier": "<Username ou Email de votre User>",
     "password": "<Mot de passe de votre User>"
 }
 ```
-json
 
 # Exécution
 
