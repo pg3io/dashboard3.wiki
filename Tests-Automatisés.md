@@ -13,19 +13,18 @@ Le dossier 'tests' contient des tests automatisés du front-end via [Cypress](ht
   * 1 Entreprise possédant les 3 Factures et les 2 fichiers Geds.
   * 1 User
 
-| Colonne | Valeur |
-| ---- | ---- |
-| Username | _libre_ |
-| Email | _libre_ |
-| Confirmed | True | 
-| Blocked | False |
-| Info | _libre_ |
-| Factures | True |
-| Ged | True |
-| Activites | False | 
-| Role | Authenticated |
-| Entreprises | {entreprise de test} |
-
+  | Colonne | Valeur |
+  | ---- | ---- |
+  | Username | _libre_ |
+  | Email | _libre_ |
+  | Confirmed | True | 
+  | Blocked | False |
+  | Info | _libre_ |
+  | Factures | True |
+  | Ged | True |
+  | Activites | False | 
+  | Role | Authenticated |
+  | Entreprises | {entreprise de test} |
 
 3. Créer le fichier 'cypress.env.json' sur le même format que 'example.env.json'
 
