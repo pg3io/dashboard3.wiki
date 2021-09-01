@@ -34,7 +34,8 @@ Le dossier 'tests' contient des tests automatisés du front-end via [Cypress](ht
     "identifier": "<Username ou Email de votre User>",
     "password": "<Mot de passe de votre User>"
 }
-```json
+```
+json
 
 # Exécution
 
