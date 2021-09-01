@@ -12,7 +12,8 @@ Le dossier 'tests' contient des tests automatisés du front-end via [Cypress](ht
   * 2 Geds
   * 1 Entreprise possédant les 3 Factures et les 2 fichiers Geds.
   * 1 User
-
+    | Colonne | Valeur |
+    | ---- | ---- |
     | Username | _libre_ |
     | Email | _libre_ |
     | Confirmed | True | 
