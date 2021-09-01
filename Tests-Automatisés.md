@@ -4,7 +4,7 @@ Le dossier 'tests' contient des tests automatisés du front-end via [Cypress](ht
 # Setup
 1. Exécuter ```npm install``` dans le dossier 'tests'.
 
-2. Aussi modulables que nous avons pu rendre ces tests, ils nécessitent l'insertion manuelle (pour l'instant :wink:) de certaines données.
+2. Insérer les données dans Strapi
 
   > les valeurs non spécifiés ci-dessous doivent être définies par le développeur.
 
