@@ -40,9 +40,7 @@
 | Text | footer |
 | Rich Text | login |
 | Media | logo |
-| Text | grafana_url |
 | Boolean | zammad |
-| Boolean | grafana |
 ### Zammad (optionel)
 
 url : URL de votre applicatif Zammad (ex : https://zammad.example.com/)
