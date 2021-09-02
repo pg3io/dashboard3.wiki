@@ -23,7 +23,6 @@
 | Rich text | info |
 | Relation-with | entreprise a plusieurs Factures |
 | Relation-with | entreprise a plusieurs Geds |
-| Text | grafana_id |
 ### Ajouter au user créé de base par strapi:
 | type | name |
 | ---- | ---- |
