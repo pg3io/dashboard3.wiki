@@ -38,6 +38,6 @@ Le dossier 'tests' contient des tests automatisés du front-end via [Cypress](ht
 
 # Exécution
 
-Exécuter ```npm test``` à la racine pour afficher les résultats dans le terminal
-Exécuter ```npm run test-ui``` à la racine pour visualiser le déroulement des tests dans un navigateur
+* Exécuter ```npm test``` à la racine pour afficher les résultats dans le terminal
+* Exécuter ```npm run test-ui``` à la racine pour visualiser le déroulement des tests dans un navigateur
 
