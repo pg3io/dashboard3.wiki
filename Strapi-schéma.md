@@ -23,6 +23,10 @@
 | Rich text | info |
 | Relation-with | entreprise a plusieurs Factures |
 | Relation-with | entreprise a plusieurs Geds |
+| JSON | tags | ex: ```json[{"tag": "prod"}, {"tag": "sample"}, {"tag": "dev"}, ...]```
+
+> Les tags servent à faire le lien entre les urls du fichier [list.yml](https://github.com/pg3io/crawlurl/sources/list.yml) du crawlurl et les Entreprises dans Strapi
+
 ### Ajouter au user créé de base par strapi:
 | type | name |
 | ---- | ---- |
@@ -41,6 +45,7 @@
 | Rich Text | login |
 | Media | logo |
 | Boolean | zammad |
+| Boolean | graph |
 ### Zammad (optionel)
 
 url : URL de votre applicatif Zammad (ex : https://zammad.example.com/)
@@ -51,3 +56,12 @@ token : un token pour l'API Zammad, [Permissions nécéssaires](https://github.c
 | ---- | ---- |
 | Text | token |
 | Text | url |
+### Crawlurl (optionel)
+Dashboard3 peut être relié au projet [crawlurl](https://github.com/pg3io/crawlurl) et faire un rendu des données dans un graph. Pour cela le parametre Boolean "graph' doit être à true et le Single Type ci dessous doit être rempli.
+
+| type | name |
+| ---- | ---- |
+| Text | url |
+| Text | token |
+| Text | org |
+| Text | bucket |
