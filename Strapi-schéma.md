@@ -25,7 +25,7 @@
 | Relation-with | entreprise a plusieurs Geds |
 | JSON | tags | ex: ```json[{"tag": "prod"}, {"tag": "sample"}, {"tag": "dev"}, ...]```
 
-> Les tags servent à faire le lien entre les urls du fichier [list.yml](https://github.com/pg3io/crawlurl/sources/list.yml) du crawlurl et les Entreprises dans Strapi
+> Les tags servent à faire le lien entre les urls du fichier [list.yml](https://github.com/pg3io/crawlurl/blob/master/sources/list.yml) du crawlurl et les Entreprises dans Strapi
 
 ### Ajouter au user créé de base par strapi:
 | type | name |
