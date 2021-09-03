@@ -18,6 +18,12 @@
 
 **Parametre**
 * find
+
+**Zammad**
+* find
+
+**Crawlurl**
+* find
 ### Users-permissions
 * user
   * count
