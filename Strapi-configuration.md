@@ -1,5 +1,3 @@
-Autorisations
----
 # Roles - Permissions
 ## Authenticated
 ### Application
