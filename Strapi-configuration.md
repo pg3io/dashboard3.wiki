@@ -1,6 +1,9 @@
-# Autorisations
-## Roles - Permissions
+Autorisations
+---
+# Roles - Permissions
+## Authenticated
 ### Application
+
 **Entreprise**
 * count
 * find
@@ -24,25 +27,31 @@
 
 **Crawlurl**
 * find
+
 ### Users-permissions
-* auth
+
+**auth**
   * callback
   * connect
-* user
+
+**user**
   * count
   * find
   * me
   * findone
   * update
-* userpermission
+
+**userpermission**
   * searchusers
 
-### Public
+## Public
+### Application
+
 **Parametre**
 * find
 
 ### Users-permissions
-* auth
+**auth**
   * callback
   * connect
 
