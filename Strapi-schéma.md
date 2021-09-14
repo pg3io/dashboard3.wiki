@@ -34,7 +34,6 @@
 | Relation-with | user a plusieurs Entreprises |
 | Boolean | factures |
 | Boolean | ged |
-| Boolean | activites |
 ## Single type
 ### Paramètre
 | type | name |
