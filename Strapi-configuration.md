@@ -25,6 +25,9 @@
 **Crawlurl**
 * find
 ### Users-permissions
+* auth
+  * callback
+  * connect
 * user
   * count
   * find
@@ -37,6 +40,11 @@
 ### Public
 **Parametre**
 * find
+
+### Users-permissions
+* auth
+  * callback
+  * connect
 
 # Configuration
 *installer le plugin graphql*
