@@ -45,6 +45,7 @@
 | Media | logo |
 | Boolean | zammad |
 | Boolean | graph |
+| Boolean | backups |
 ### Zammad (optionel)
 
 url : URL de votre applicatif Zammad (ex : https://zammad.example.com/)
